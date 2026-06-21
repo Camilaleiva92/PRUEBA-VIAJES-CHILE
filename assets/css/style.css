@@ -1,0 +1,43 @@
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+h2 {
+    font-weight: 700;
+}
+
+.navbar {
+    background-color: transparent !important;
+    transition: background-color 0.5s ease;
+}
+
+.navbar.scrolled {
+    background-color: #17a2b8 !important; 
+}
+
+.carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+
+#quienes-somos .bg-info {
+    border-radius: 5px;
+}
+
+.card-img-top {
+  height: 200px;       
+  object-fit: cover;
+}
+
+.card p {
+font-size: smaller;
+}
+
+@media (max-width: 767.98px) {
+        #quienes-somos {
+        display: none;
+    }
+}
